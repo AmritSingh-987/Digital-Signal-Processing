@@ -12,17 +12,14 @@ Open `ZTransform_SampleDelays.m` in MATLAB and click **Run**. The script generat
 
 ## Figures & Screenshots
 
-After running the script in MATLAB, capture screenshots of the three figures and save them in a `screenshots/` subfolder using the filenames below:
-
 * **Part 1 — Original and Delayed Signal**
-  ![Original and Delayed Signal](screenshots/part1_original_and_delayed.png)
+  ![Original and Delayed Signal](figure%201.png)
 
 * **Part 2 — Moving Average Filter Output ($H(z) = 0.5 + 0.5z^{-1}$)**
-  ![Average Filter Output](screenshots/part2_average_output.png)
+  ![Average Filter Output](figure%202.png)
 
 * **Part 2 — Modified Weighted Filter Output ($H(z) = 0.8 + 0.2z^{-1}$)**
-  ![Modified Filter Output](screenshots/part2_modified_output.png)
-
+  ![Modified Filter Output](figure%203.png)
 > **Note:** The images above will display automatically on GitHub once you capture the MATLAB figure screenshots and upload them to the `screenshots/` directory.
 
 ---
