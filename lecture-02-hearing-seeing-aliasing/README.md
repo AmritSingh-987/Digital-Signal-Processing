@@ -3,7 +3,7 @@
 
 ## Purpose
 
-Explore how changing the sample rate affects the representation and playback of an original **7 kHz** sine tone. Downsampling **without an anti-aliasing filter** intentionally illustrates frequency folding.
+To explore how changing the sample rate affects the representation and playback of an original **7 kHz** sine tone. Downsampling **without an anti-aliasing filter** intentionally illustrates frequency folding.
 
 ## Experiment setup
 
