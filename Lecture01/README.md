@@ -1,9 +1,9 @@
 Lecture 01: Signal Visualization
 Task 2: Compare Different Frequencies
-Which signal changes fastest? The 10 Hz sine wave changes fastest.
-Which signal has the lowest frequency? The 2 Hz sine wave has the lowest frequency.
-How can you see the difference in the plots? Over the 1-second window, the 2 Hz plot shows 2 full cycles, the 5 Hz plot shows 5 full cycles, and the 10 Hz plot shows 10 full cycles—higher frequency compresses the wave peaks closer together in time.
-Task 3: Compare Different Amplitudes
+1. Which signal changes fastest? The 10 Hz sine wave changes fastest.
+2. Which signal has the lowest frequency? The 2 Hz sine wave has the lowest frequency.
+3. How can you see the difference in the plots? Over the 1-second window, the 2 Hz plot shows 2 full cycles, the 5 Hz plot shows 5 full cycles, and the 10 Hz plot shows 10 full cycles—higher frequency compresses the wave peaks closer together in time.
+
 Which signal has the largest amplitude? The sine wave with amplitude 2 has the largest peak magnitude (reaching +2 and -2).
 Does changing amplitude change frequency? No. Scaling amplitude changes the vertical peak height, while the number of cycles per second (frequency) and period stay identical.
 Give one real-world example where amplitude is important. Audio signals: higher signal amplitude corresponds to louder sound pressure before reaching speaker or amplifier clipping.
