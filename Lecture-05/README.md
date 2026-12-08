@@ -1,4 +1,3 @@
-```markdown
 # Lecture 5 Assignment: Fourier Series, DTFT, and DFT
 
 ## Exercise 1: Build a Square Wave from Harmonics
@@ -36,7 +35,3 @@
 - **Tool used:** Gemini
 - **How I used it:** Generated starter MATLAB scripts for Exercises 1–4 and organized the structure of this `README.md`.
 - **What I verified or changed:** Executed each script in MATLAB, set my own $d$ value in Exercise 3, inspected all saved plots, and adjusted the explanations to match what I observed.
-
-```
-
-Before submitting, double-check **Exercise 3**: with $d = 5$, $f_2 = 13.2 + 0.17(5) = 14.05\text{ Hz}$ (which gives $56.2$ cycles in $4\text{ seconds}$ and sits right next to the $14\text{ Hz}$ bin), whereas $13.20\text{ Hz}$ corresponds to $d = 0$. Make sure your written numbers match whichever $d$ value you actually ran in your MATLAB plots.
