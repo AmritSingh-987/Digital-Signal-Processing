@@ -1,4 +1,5 @@
 Lecture 01: Signal Visualization
+
 Task 2: Compare Different Frequencies
 1. Which signal changes fastest? The 10 Hz sine wave changes fastest.
 2. Which signal has the lowest frequency? The 2 Hz sine wave has the lowest frequency.
