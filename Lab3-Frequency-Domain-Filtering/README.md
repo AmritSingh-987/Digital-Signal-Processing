@@ -40,7 +40,6 @@ Explore two-dimensional image filtering in the frequency domain using `fft2`, `f
 * `fftshift` relocates the zero-frequency (DC) term from the array corner to the center of the displayed spectrum.
 * Applying `log(1 + abs(...))` compresses the dynamic range so weaker high-frequency components stand out clearly.
 
-![Log-Magnitude Spectrum](01_log_magnitude_spectrum.png)
 
 **My observation after running MATLAB:** [Describe where the strongest parts of the spectrum appear and what details you see.]
 
