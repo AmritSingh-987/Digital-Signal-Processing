@@ -12,43 +12,37 @@ This laboratory investigates two-dimensional spatial filtering in MATLAB (`lab2.
 * Created a $101 \times 101$ discrete unit impulse $\delta[m,n]$ positioned at center coordinates `(51, 51)` and convolved it with a $3 \times 3$ box averaging kernel (`ones(3,3)/9`) via `conv2(..., 'same')`.
 * The output directly reveals the filter's spatial impulse response $h[m,n]$ as a $3 \times 3$ central square where every entry equals $1/9$ ($\approx 0.1111$).
 
-![Figure 1](Figure_1.png)
-![Figure 2](Figure_2.png)
+![Figure 5](Figure_5.png)
+
 
 ### 2. Low-Pass Filtering: Box vs. Gaussian & Separability
 * Evaluated spatial smoothing across three low-pass kernels: a $3 \times 3$ box filter ($1/9$), a $7 \times 7$ box filter ($1/49$), and a $7 \times 7$ separable 2D Gaussian filter (`h_gauss = g1d' * g1d`, `sigma = 1.2`) using `'replicate'` boundary padding.
 * Increasing kernel dimensions produces stronger blurring, whereas the separable Gaussian kernel achieves a smooth intensity fall-off without the abrupt edges of a uniform rectangular box window.
 
-![Figure 3](Figure_3.png)
 ![Figure 4](Figure_4.png)
 
 ### 3. Unsharp Masking (Image Sharpening)
 * Generated a blurred baseline (`I_blur`), isolated high-frequency edge detail using `mask = I - I_blur`, and added the scaled detail back via `I + gain * mask` (`gain = 1.0`), clamping final pixel values to `[0, 1]`.
 * Reinforcing high-frequency components noticeably sharpens object boundaries and fine surface textures compared to the original and low-pass filtered images.
 
-![Figure 5](Figure_5.png)
-![Figure 6](Figure_6.png)
+![Figure 3](Figure_3.png)
+
 
 ### 4. Edge Detection: Sobel & Laplacian Operators
 * Extracted first-order horizontal and vertical spatial derivatives ($G_x, G_y$) with Sobel kernels and combined them into overall gradient magnitude using `hypot(Gx, Gy)`.
 * Computed second-order derivative edge responses using `fspecial('laplacian', 0.2)`.
 
-![Figure 7](Figure_7.png)
-![Figure 8](Figure_8.png)
+
 
 ### 5. Correlation vs. Convolution (Kernel Flip)
 * Tested `conv2(I, h_box3, 'same')` against `imfilter(I, h_box3, 'conv', 'same')` and verified their maximum element-wise difference with `max(abs(C1(:) - C2(:)))`.
 * Because `h_box3` is spatially symmetric, rotating the kernel by $180^\circ$ for true convolution produces the same output as spatial correlation (up to floating-point precision).
 
-![Figure 9](Figure_9.png)
-![Figure 10](Figure_10.png)
 
 ### 6. Boundary Handling Modes
 * Filtered image `I` with `h_box7` using `'replicate'`, `'symmetric'`, and `'circular'` boundary padding options.
 * Each mode extrapolates out-of-bounds pixels along image margins and corners differently, changing border continuity and wrap-around behavior.
 
-![Figure 11](Figure_11.png)
-![Figure 12](Figure_12.png)
 
 ---
 
