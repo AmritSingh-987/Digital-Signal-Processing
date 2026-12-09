@@ -45,3 +45,42 @@ The algorithm analyzes images through a systematic 2D signal processing pipeline
 <p align="center">
   <img src="summer_tire_masks.png" width="95%" alt="Summer Tire Morphological Masks" />
   <br />
+  <em>Figure 3: Morphological processing steps for summer_tire.jpg showing minimal noise response.</em>
+</p>
+
+---
+
+## 5. Candidate Detection & Classification Results
+Candidates matching the size and shape criteria of metallic studs are extracted and overlaid with visual markers.
+
+<p align="center">
+  <img src="studded_tire_detection.png" width="60%" alt="Final Stud Detection Overlay" />
+  <br />
+  <em>Figure 4: Detected stud candidates overlaid on studded_tire.jpeg (42 studs identified — Classified: STUDDED TIRE).</em>
+</p>
+
+### Classification Summary Table
+
+| Input Image File | Detected Candidates | Decision Threshold | Predicted Label | Result |
+| :--- | :---: | :---: | :---: | :---: |
+| **`studded_tire.jpeg`** | **42** | $\ge 20$ candidates | **STUDDED TIRE** | Confirmed |
+| **`summer_tire.jpg`** | **3** | $\ge 20$ candidates | **NON-STUDDED TIRE** | Confirmed |
+
+*Numerical results and detection counts are automatically logged to `detection_results.csv`.*
+
+---
+
+## 6. Limitations & Considerations
+* **Specular Reflections**: Wet tread, water droplets, or highly reflective rubber edges can generate false positives.
+* **Environmental Noise**: Stones, debris, or salt residue trapped in the tread can occasionally mimic stud geometry.
+* **Illumination & Contrast**: Fixed binarization thresholds depend on consistent ambient lighting conditions.
+
+---
+
+## 7. Conclusions
+The combination of a morphological white top-hat filter and connected-component labeling proves to be an effective and computationally lightweight approach for automated visual inspection of tires. The empirical classification threshold of 20 candidates cleanly distinguishes studded winter tires from standard summer tires.
+
+---
+
+## 8. Running the Project
+1. Open MATLAB with
